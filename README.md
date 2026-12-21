@@ -1,6 +1,6 @@
 # Vitrine MVC
 
-Aplicação monolítica MVC com Node.js, Express, EJS e MongoDB Atlas. O mesmo serviço aplica a regra de negócio, persiste dados e renderiza a interface no servidor.
+Aplicação web de vitrine de produtos organizada em MVC. O servidor Node.js com Express renderiza páginas EJS e utiliza MongoDB para persistir o catálogo.
 
 ## Recursos
 
